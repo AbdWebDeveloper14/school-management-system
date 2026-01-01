@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Management Dashboard</title>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header>
+  <h1>School Management System</h1>
+  <button id="logout">Logout</button>
+</header>
+
+<div class="main_sec">
+  <section class="welcome">
+    <h2>Welcome, <span id="userName"></span>!</h2>
+    <p>Email: <span id="userEmail"></span></p>
+    <p>Role: <span id="userRole"></span></p>
+  </section>
+  
+  <section class="add-student">
+    <h3>Add New Student</h3>
+  <form id="studentForm">
+    <input type="text" id="studentName" placeholder="Student Name" required>
+    <input type="number" id="studentAge" placeholder="Age" required>
+    <input type="text" id="studentClass" placeholder="Class" required>
+    <input type="text" id="studentSection" placeholder="Section" required>
+    <button type="submit">Add Student</button> 
+  </form>
+</section>
+</div>
+
+<section class="students-list">
+  <h3>All Students</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Class</th>
+        <th>Section</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="studentTableBody">
+      <!-- Students will populate here -->
+    </tbody>
+  </table>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>

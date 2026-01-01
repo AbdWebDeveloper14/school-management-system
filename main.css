@@ -1,0 +1,135 @@
+:root{
+  --primary-green:#1B5E20;
+  --secondary-green:#2E7D32;
+  --accent-green:#66BB6A;
+  --bg:#F1F8F4;
+  --card-bg:#FFFFFF;
+  --text:#1F2933;
+  --text-muted:#4B5563;
+}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background: linear-gradient(90deg, var(--primary-green), var(--secondary-green));
+  color:#fff;
+}
+
+header h1{
+  margin:0;
+  font-size:24px;
+}
+
+header button{
+  padding:8px 16px;
+  background: var(--accent-green);
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  color:#fff;
+  font-weight:500;
+  transition:0.3s;
+}
+
+header button:hover{
+  background: var(--secondary-green);
+}
+.main_sec{
+  display: flex;
+  flex-direction: row;
+  flex: wrap;
+}
+
+
+.welcome{
+  padding:30px 40px;
+}
+
+@media (max-width:768px) {
+  .main_sec{
+    flex-direction: column;
+  }
+  #studentForm{
+    align-items: center;
+    display: block !important;
+  }
+}
+.add-student{
+  padding:0 40px 20px 40px;
+  background-color: var(--card-bg);
+  margin: 20px;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.add-student input{
+  padding:10px;
+  margin:5px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.add-student button{
+  padding:10px 20px;
+  border:none;
+  background: var(--primary-green);
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.add-student button:hover{
+  background: var(--secondary-green);
+}
+
+.students-list{
+  padding:0 40px 40px 40px;
+}
+
+table{
+  width:100%;
+  border-collapse: collapse;
+  margin-top:10px;
+}
+
+table th, table td{
+  border:1px solid #ccc;
+  padding:10px;
+  text-align:center;
+}
+
+table th{
+  background-color: var(--primary-green);
+  color:#fff;
+}
+
+table tr:nth-child(even){
+  background-color:#f9f9f9;
+}
+
+table tr:hover{
+  background-color:#e0f2e9;
+}
+
+button.delete{
+  background-color:#E53935;
+  padding:5px 10px;
+  border:none;
+  border-radius:5px;
+  color:#fff;
+  cursor:pointer;
+}
+
+button.delete:hover{
+  background-color:#B71C1C;
+}
